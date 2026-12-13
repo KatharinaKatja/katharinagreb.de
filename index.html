@@ -165,6 +165,23 @@
 									</div>
 								</div>
 
+								<p class="eyebrow abstand">Preisrechner</p>
+								<div class="rechner" id="rechner">
+									<div class="rechner-wahl" role="radiogroup" aria-label="Bereich wählen">
+										<button type="button" role="radio" aria-checked="true" data-satz="50" data-name="IT">IT <span>50 €</span></button>
+										<button type="button" role="radio" aria-checked="false" data-satz="35" data-name="Buchhaltung">Buchhaltung <span>35 €</span></button>
+										<button type="button" role="radio" aria-checked="false" data-satz="25" data-name="Office &amp; Marketing">Office &amp; Marketing <span>25 €</span></button>
+									</div>
+									<label class="rechner-label" for="rechner-std">Stunden: <b id="rechner-std-wert">10</b></label>
+									<input type="range" id="rechner-std" min="1" max="80" step="1" value="10" />
+									<div class="rechner-ergebnis">
+										<div><span>Netto</span><b id="rechner-netto">500 €</b></div>
+										<div><span>inkl. 19 % MwSt.</span><b id="rechner-brutto">595 €</b></div>
+									</div>
+									<p class="hinweis">Unverbindliche Schätzung. Den genauen Preis bekommst du nach dem Erstgespräch.</p>
+									<a id="rechner-anfrage" href="mailto:info@katharinagreb.de" class="button primary">Mit dieser Schätzung anfragen</a>
+								</div>
+
 								<p class="eyebrow abstand">Immer dabei</p>
 								<ul class="inklusive">
 									<li>Kostenloses Erstgespräch</li>
@@ -331,6 +348,7 @@
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script src="assets/js/preisrechner.js"></script>
 			<script src="assets/js/hero3d.min.js" defer></script>
 
 	</body>
