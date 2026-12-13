@@ -306,3 +306,4 @@ body.kgw .rechner .button { margin-top: 1.2rem; }
 	body.kgw .rechner-wahl button span { font-size: 1rem; margin-top: 0; }
 	body.kgw .rechner-ergebnis b { font-size: 1.6rem; }
 }
+body.kgw .zeilen span a.faq-link { color: inherit; border-bottom: 1px dotted currentColor; text-decoration: none; }

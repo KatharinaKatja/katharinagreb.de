@@ -36,3 +36,18 @@
 	regler.addEventListener('input', rechnen);
 	rechnen();
 })();
+
+// Links mit data-faq: Pop-up "Kontakt" öffnen, passende FAQ-Frage aufklappen und hinscrollen.
+(function () {
+	// main.js stoppt Klicks innerhalb der Pop-ups, darum direkt am Link lauschen.
+	var links = document.querySelectorAll('a[data-faq]');
+	Array.prototype.forEach.call(links, function (link) {
+		link.addEventListener('click', function () {
+			var ziel = document.getElementById(link.getAttribute('data-faq'));
+			if (!ziel) return;
+			ziel.open = true;
+			// Warten, bis main.js das Pop-up gewechselt und nach oben gescrollt hat.
+			setTimeout(function () { ziel.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 900);
+		});
+	});
+})();
