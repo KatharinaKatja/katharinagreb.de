@@ -78,7 +78,9 @@ body.kgw #bg:before {
 
 /* Kopfbereich */
 body.kgw #header > *:before { background: var(--linie); }
-body.kgw #header .logo { border-color: rgba(244, 243, 239, 0.5); }
+body.kgw #header .logo { border: 0; border-radius: 0; width: 7rem; height: 7rem; line-height: 1; }
+body.kgw #header .logo img { width: 100%; height: auto; max-width: none; max-height: none; display: block; }
+@media screen and (max-width: 736px) { body.kgw #header .logo { width: 5.5rem; height: 5.5rem; } }
 body.kgw #header .content { border-color: var(--linie); }
 body.kgw #header .content .inner { padding: 2.6rem 2rem 2.4rem; }
 body.kgw #header h1 {
