@@ -225,9 +225,6 @@ body.kgw .social-liste a {
 body.kgw .social-liste a:hover { background: var(--blau); color: #fff; border-color: var(--blau); }
 body.kgw .social-liste img { width: 20px; height: 20px; }
 
-/* Fußzeile */
-body.kgw #footer .copyright { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.14em; opacity: 0.7; }
-body.kgw #footer .copyright a { border-bottom: 1px dotted rgba(244, 243, 239, 0.5); }
 
 /* Handy */
 @media screen and (max-width: 736px) {
