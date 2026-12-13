@@ -169,7 +169,7 @@ body.kgw .paketkarte p { margin: 0; color: var(--grau); font-size: 0.95rem; }
 body.kgw .hinweis { font-size: 0.85rem; color: var(--grau); margin: 0.9rem 0 0; }
 
 /* Preise */
-body.kgw .preise { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+body.kgw .preise { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 body.kgw .preis { background: var(--karte); border: 1px solid var(--linie); padding: 1.4rem 1.3rem 1.2rem; }
 body.kgw .preis.hervor { background: var(--blau); border-color: var(--blau); }
 body.kgw .preis.hervor .eyebrow, body.kgw .preis.hervor .klein, body.kgw .preis.hervor p { color: rgba(255, 255, 255, 0.85); }
@@ -240,7 +240,7 @@ body.kgw .social-liste img { width: 20px; height: 20px; }
 	body.kgw .zeilen.werdegang span { flex: none; }
 }
 body.kgw .nowrap { white-space: nowrap; }
-body.kgw .preis .eyebrow { white-space: nowrap; letter-spacing: 0.1em; }
+body.kgw .preis .eyebrow { letter-spacing: 0.1em; line-height: 1.5; min-height: 3em; }
 
 /* Hero: Call-to-Action und Kunden (Social Proof) */
 body.kgw #header ul.hero-cta { justify-content: center; margin: 1.6rem 0 0; }
@@ -299,6 +299,8 @@ body.kgw .rechner-ergebnis span { display: block; font-family: var(--mono); font
 body.kgw .rechner-ergebnis b { font-size: 2.2rem; font-weight: 700; letter-spacing: -0.04em; }
 body.kgw .rechner .button { margin-top: 1.2rem; }
 @media screen and (max-width: 736px) {
-	body.kgw .rechner-wahl button span { font-size: 1rem; }
+	body.kgw .rechner-wahl { grid-template-columns: 1fr; }
+	body.kgw .rechner-wahl button { display: flex; justify-content: space-between; align-items: center; text-align: left; }
+	body.kgw .rechner-wahl button span { font-size: 1rem; margin-top: 0; }
 	body.kgw .rechner-ergebnis b { font-size: 1.6rem; }
 }
