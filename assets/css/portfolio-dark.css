@@ -1,0 +1,309 @@
+/* Startseite: dunkler Stil im Look des Portfolios 2026.
+   Wird nur auf der Startseite geladen (body.kgw) – main.css und das Starter-Kit bleiben unverändert. */
+
+@font-face {
+	font-family: 'Instrument Sans';
+	font-style: normal;
+	font-weight: 400 700;
+	font-display: swap;
+	src: url('../fonts/instrument-sans-latin-var.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'IBM Plex Mono';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url('../fonts/ibm-plex-mono-latin-400.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'IBM Plex Mono';
+	font-style: normal;
+	font-weight: 500;
+	font-display: swap;
+	src: url('../fonts/ibm-plex-mono-latin-500.woff2') format('woff2');
+}
+
+body.kgw {
+	--blau: #3c36d4;
+	--blau-hell: #8f8bff;
+	--dunkel: #131418;
+	--karte: #1c1d23;
+	--linie: rgba(244, 243, 239, 0.16);
+	--papier: #f4f3ef;
+	--grau: rgba(244, 243, 239, 0.66);
+	--mono: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
+	background: var(--dunkel);
+	color: var(--papier);
+}
+
+body.kgw, body.kgw input, body.kgw select, body.kgw textarea {
+	font-family: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+	font-weight: 400;
+	font-size: 1.05rem;
+	line-height: 1.6;
+}
+
+/* Überschriften: Grotesk, eng, ohne Versalien – wie im Portfolio */
+body.kgw h1, body.kgw h2, body.kgw h3 {
+	text-transform: none;
+	letter-spacing: -0.02em;
+	font-weight: 700;
+	color: var(--papier);
+}
+body.kgw h3 { font-size: 1.1rem; line-height: 1.3; margin-bottom: 0.4rem; }
+body.kgw p { margin-bottom: 1.25rem; }
+body.kgw a { border-bottom-color: rgba(143, 139, 255, 0.5); }
+body.kgw a:hover { color: var(--blau-hell); border-bottom-color: transparent; }
+
+body.kgw .eyebrow {
+	font-family: var(--mono);
+	font-size: 0.72rem;
+	font-weight: 500;
+	letter-spacing: 0.18em;
+	text-transform: uppercase;
+	color: var(--blau-hell);
+	margin: 0 0 0.6rem;
+}
+body.kgw .eyebrow.abstand { margin-top: 2.8rem; margin-bottom: 1rem; }
+body.kgw .akzent { color: var(--blau-hell); }
+
+/* Hintergrund: dunkel mit blauem Licht statt Foto */
+body.kgw #bg:after {
+	background-image: radial-gradient(ellipse 60% 55% at 50% 42%, rgba(60, 54, 212, 0.38), rgba(60, 54, 212, 0) 70%);
+	background-color: var(--dunkel);
+}
+body.kgw #bg:before {
+	background-image: linear-gradient(to top, rgba(19, 20, 24, 0.35), rgba(19, 20, 24, 0.35)), url("../../images/overlay.png");
+}
+
+/* Kopfbereich */
+body.kgw #header > *:before { background: var(--linie); }
+body.kgw #header .logo { border-color: rgba(244, 243, 239, 0.5); }
+body.kgw #header .content { border-color: var(--linie); }
+body.kgw #header .content .inner { padding: 2.6rem 2rem 2.4rem; }
+body.kgw #header h1 {
+	font-size: clamp(2.4rem, 5.4vw, 4.2rem);
+	line-height: 1;
+	letter-spacing: -0.045em;
+	margin: 0 0 1.1rem;
+}
+body.kgw #header .content p { text-transform: none; letter-spacing: 0; line-height: 1.45; }
+body.kgw #header .content p.eyebrow { font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--grau); }
+body.kgw #header .content p.claim { font-size: clamp(1.1rem, 1.8vw, 1.35rem); font-weight: 500; letter-spacing: -0.01em; margin: 0 0 0.8rem; }
+body.kgw #header .content p.kurz { font-size: 0.98rem; color: var(--grau); margin: 0; }
+
+body.kgw #header nav ul { border-color: var(--linie); border-radius: 2px; }
+body.kgw #header nav ul li { border-left-color: var(--linie); }
+body.kgw #header nav.use-middle:after { background: var(--linie); }
+body.kgw #header nav ul li a {
+	font-family: var(--mono);
+	font-size: 0.75rem;
+	letter-spacing: 0.16em;
+}
+body.kgw #header nav ul li a:hover { background-color: var(--blau); color: #fff; }
+
+/* Pop-ups */
+body.kgw #main article {
+	background-color: rgba(19, 20, 24, 0.94);
+	border: 1px solid var(--linie);
+	border-radius: 2px;
+	width: 44rem;
+	padding-top: 3.5rem;
+}
+body.kgw #main article.breit { width: 52rem; }
+body.kgw #main article h2.titel,
+body.kgw #main article h2.major {
+	font-size: clamp(1.8rem, 3.6vw, 2.5rem);
+	line-height: 1.08;
+	letter-spacing: -0.035em;
+	border: 0;
+	padding: 0;
+	width: auto;
+	margin: 0 0 1.6rem;
+}
+
+/* Buttons wie im Portfolio: eckig, blau */
+body.kgw .button, body.kgw input[type="submit"] {
+	border-radius: 2px;
+	box-shadow: inset 0 0 0 1px rgba(244, 243, 239, 0.5);
+	font-family: var(--mono);
+	font-size: 0.72rem;
+	letter-spacing: 0.14em;
+	height: 3rem;
+	line-height: 3rem;
+	padding: 0 1.5rem;
+	border-bottom: 0;
+}
+body.kgw .button.primary { background-color: var(--blau); box-shadow: none; color: #fff !important; }
+body.kgw .button.primary:hover { background-color: #4f49e6; color: #fff; }
+body.kgw .button:hover { color: #fff; background-color: rgba(244, 243, 239, 0.08); }
+body.kgw ul.actions { margin-top: 2rem; }
+
+/* Leistungen */
+body.kgw .leistungen { border-top: 1px solid var(--linie); }
+body.kgw .leistung {
+	display: grid;
+	grid-template-columns: 3.2rem 1fr auto;
+	gap: 1rem;
+	align-items: start;
+	padding: 1.2rem 0;
+	border-bottom: 1px solid var(--linie);
+}
+body.kgw .leistung .nr { font-size: 1.6rem; font-weight: 700; letter-spacing: -0.04em; color: var(--blau-hell); line-height: 1.1; }
+body.kgw .leistung p { margin: 0 0 0.35rem; color: var(--grau); font-size: 0.98rem; }
+body.kgw .leistung p.tags { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.04em; color: rgba(244, 243, 239, 0.5); margin: 0; }
+body.kgw .leistung .satz {
+	font-family: var(--mono);
+	font-size: 0.78rem;
+	font-weight: 500;
+	white-space: nowrap;
+	background: var(--blau);
+	color: #fff;
+	padding: 0.25rem 0.6rem;
+	margin-top: 0.1rem;
+}
+
+body.kgw .pakete { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+body.kgw .paketkarte { background: var(--karte); border: 1px solid var(--linie); padding: 1.3rem 1.4rem; }
+body.kgw .paketkarte p { margin: 0; color: var(--grau); font-size: 0.95rem; }
+body.kgw .hinweis { font-size: 0.85rem; color: var(--grau); margin: 0.9rem 0 0; }
+
+/* Preise */
+body.kgw .preise { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+body.kgw .preis { background: var(--karte); border: 1px solid var(--linie); padding: 1.4rem 1.3rem 1.2rem; }
+body.kgw .preis.hervor { background: var(--blau); border-color: var(--blau); }
+body.kgw .preis.hervor .eyebrow, body.kgw .preis.hervor .klein, body.kgw .preis.hervor p { color: rgba(255, 255, 255, 0.85); }
+body.kgw .preis .betrag { font-size: 2.6rem; font-weight: 700; letter-spacing: -0.045em; line-height: 1.05; }
+body.kgw .preis .klein { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--grau); margin: 0.2rem 0 0.9rem; }
+body.kgw .preis p { margin: 0; font-size: 0.92rem; color: var(--grau); line-height: 1.45; }
+
+/* Zeilen (Preisliste, Kontakt, Werdegang) */
+body.kgw .zeilen { margin-top: 1.6rem; border-top: 1px solid var(--linie); }
+body.kgw .zeilen > div {
+	display: flex;
+	justify-content: space-between;
+	gap: 1.5rem;
+	padding: 0.75rem 0;
+	border-bottom: 1px solid var(--linie);
+}
+body.kgw .zeilen span { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--blau-hell); padding-top: 0.15rem; }
+body.kgw .zeilen b { font-weight: 500; text-align: right; }
+body.kgw .zeilen.werdegang { margin-top: 0; }
+body.kgw .zeilen.werdegang > div { justify-content: flex-start; }
+body.kgw .zeilen.werdegang span { flex: 0 0 8.5rem; }
+body.kgw .zeilen.werdegang b { text-align: left; font-size: 0.95rem; }
+
+/* Über mich */
+body.kgw .ueber { display: grid; grid-template-columns: 15rem 1fr; gap: 2rem; align-items: start; }
+body.kgw .portrait { background: var(--blau); aspect-ratio: 2 / 3; overflow: hidden; }
+body.kgw .portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
+body.kgw .ueber p { color: var(--grau); }
+body.kgw .fakten { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--papier); }
+body.kgw .fakten div { padding-top: 0.8rem; }
+body.kgw .fakten b { display: block; font-size: 1.8rem; font-weight: 700; letter-spacing: -0.04em; color: var(--blau-hell); line-height: 1.1; }
+body.kgw .fakten span { font-size: 0.82rem; color: var(--grau); }
+body.kgw .projekte { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+body.kgw .projekte > div { background: var(--karte); border: 1px solid var(--linie); padding: 1rem 1.2rem; }
+body.kgw .projekte .eyebrow { font-size: 0.65rem; margin-bottom: 0.3rem; }
+body.kgw .projekte h3 { margin: 0; font-size: 1rem; }
+
+/* Rechtliches & Social Media */
+body.kgw #rechtliches h3 { margin-top: 1.6rem; }
+body.kgw .social-liste { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.8rem; }
+body.kgw .social-liste li { padding: 0; }
+body.kgw .social-liste a {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.6rem;
+	border: 1px solid var(--linie);
+	padding: 0.55rem 0.9rem;
+	font-family: var(--mono);
+	font-size: 0.75rem;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+body.kgw .social-liste a:hover { background: var(--blau); color: #fff; border-color: var(--blau); }
+body.kgw .social-liste img { width: 20px; height: 20px; }
+
+
+/* Handy */
+@media screen and (max-width: 736px) {
+	body.kgw #header .content .inner { padding: 2rem 1.2rem; }
+	body.kgw .leistung { grid-template-columns: 2.4rem 1fr; }
+	body.kgw .leistung .satz { grid-column: 2; justify-self: start; }
+	body.kgw .pakete, body.kgw .preise, body.kgw .projekte { grid-template-columns: 1fr; }
+	body.kgw .ueber { grid-template-columns: 1fr; }
+	body.kgw .portrait { aspect-ratio: 4 / 3; }
+	body.kgw .portrait img { object-position: center 30%; }
+	body.kgw .zeilen > div { flex-direction: column; gap: 0.2rem; }
+	body.kgw .zeilen b { text-align: left; }
+	body.kgw .zeilen.werdegang span { flex: none; }
+}
+body.kgw .nowrap { white-space: nowrap; }
+body.kgw .preis .eyebrow { letter-spacing: 0.1em; line-height: 1.5; min-height: 3em; }
+
+/* Hero: Call-to-Action und Kunden (Social Proof) */
+body.kgw #header ul.hero-cta { justify-content: center; margin: 1.6rem 0 0; }
+body.kgw #header .content p.kunden { margin: 1.4rem 0 0; font-size: 0.85rem; color: rgba(244, 243, 239, 0.55); }
+body.kgw #header .content p.kunden span { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--blau-hell); margin-right: 0.5rem; }
+
+/* FAQ unter den Preisen */
+body.kgw .faq { border-top: 1px solid var(--linie); }
+body.kgw .faq details { border-bottom: 1px solid var(--linie); padding: 0.85rem 0; }
+body.kgw .faq summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+body.kgw .faq summary::-webkit-details-marker { display: none; }
+body.kgw .faq summary:after { content: '+'; font-family: var(--mono); color: var(--blau-hell); }
+body.kgw .faq details[open] summary:after { content: '–'; }
+body.kgw .faq details p { margin: 0.6rem 0 0; color: var(--grau); font-size: 0.95rem; }
+body.kgw .faq details ul { margin: 0.6rem 0 0; padding-left: 1.1rem; color: var(--grau); font-size: 0.95rem; }
+body.kgw .faq details li { margin: 0.15rem 0; }
+
+/* Preise: Einleitung, Button pro Karte, "Immer dabei" (angelehnt an die Preisseite von Breakline) */
+body.kgw #preise p.intro { color: var(--grau); margin: -0.6rem 0 1.6rem; }
+body.kgw .preis { display: flex; flex-direction: column; }
+body.kgw .preis .button { margin-top: auto; position: relative; top: 1.2rem; margin-bottom: 1.2rem; width: 100%; text-align: center; }
+body.kgw .preis.hervor .button { box-shadow: none; background: #fff; color: var(--dunkel) !important; }
+body.kgw .inklusive { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem 1.5rem; }
+body.kgw .inklusive li { padding: 0 0 0 1.6rem; position: relative; font-size: 0.95rem; }
+body.kgw .inklusive li:before { content: '✓'; position: absolute; left: 0; color: var(--blau-hell); font-weight: 700; }
+@media screen and (max-width: 736px) { body.kgw .inklusive { grid-template-columns: 1fr; } }
+
+/* 3D-Hintergrund (assets/js/hero3d.min.js) */
+body.kgw #bg:after { z-index: 0; }
+body.kgw #bg canvas.hero3d { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; display: block; transition: filter 0.325s ease-in-out, transform 0.325s ease-in-out; }
+body.kgw.has-3d #bg:before { background-image: radial-gradient(ellipse 55% 45% at 50% 50%, rgba(11, 11, 16, 0.55), rgba(11, 11, 16, 0) 75%); }
+body.kgw.is-article-visible #bg canvas.hero3d { filter: blur(6px) brightness(0.6); transform: scale(1.03); }
+body.kgw #header { background-image: none; }
+
+/* Preisrechner (angelehnt an den Usage-Based Calculator von URL Box) */
+body.kgw .rechner { background: var(--karte); border: 1px solid var(--linie); padding: 1.5rem; }
+body.kgw .rechner-wahl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5rem; margin-bottom: 1.4rem; }
+body.kgw .rechner-wahl button {
+	height: auto; line-height: 1.3; padding: 0.75rem 0.6rem; white-space: normal;
+	font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.08em; border-radius: 2px;
+	box-shadow: inset 0 0 0 1px var(--linie); color: var(--papier) !important;
+}
+body.kgw .rechner-wahl button span { display: block; font-family: 'Instrument Sans', sans-serif; font-size: 1.2rem; font-weight: 700; letter-spacing: -0.02em; text-transform: none; margin-top: 0.2rem; }
+body.kgw .rechner-wahl button[aria-checked="true"] { background: var(--blau); box-shadow: none; }
+body.kgw .rechner-wahl button:focus-visible, body.kgw .rechner input[type="range"]:focus-visible { outline: 2px solid var(--blau-hell); outline-offset: 2px; }
+body.kgw .rechner-label { text-transform: none; letter-spacing: 0; font-size: 0.95rem; color: var(--grau); margin: 0 0 0.6rem; }
+body.kgw .rechner-label b { color: var(--papier); font-size: 1.1rem; }
+body.kgw .rechner input[type="range"] {
+	-webkit-appearance: none; appearance: none; width: 100%; height: 6px; border-radius: 3px; margin: 0.4rem 0 1.4rem;
+	background: linear-gradient(to right, var(--blau) var(--fill, 12%), rgba(244, 243, 239, 0.15) var(--fill, 12%));
+	opacity: 1; float: none; display: block; z-index: auto; cursor: pointer;
+}
+body.kgw .rechner input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 22px; height: 22px; border-radius: 50%; background: #fff; border: 3px solid var(--blau); }
+body.kgw .rechner input[type="range"]::-moz-range-thumb { width: 18px; height: 18px; border-radius: 50%; background: #fff; border: 3px solid var(--blau); }
+body.kgw .rechner-ergebnis { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--linie); }
+body.kgw .rechner-ergebnis div { padding-top: 0.9rem; }
+body.kgw .rechner-ergebnis span { display: block; font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--blau-hell); }
+body.kgw .rechner-ergebnis b { font-size: 2.2rem; font-weight: 700; letter-spacing: -0.04em; }
+body.kgw .rechner .button { margin-top: 1.2rem; }
+@media screen and (max-width: 736px) {
+	body.kgw .rechner-wahl { grid-template-columns: 1fr; }
+	body.kgw .rechner-wahl button { display: flex; justify-content: space-between; align-items: center; text-align: left; }
+	body.kgw .rechner-wahl button span { font-size: 1rem; margin-top: 0; }
+	body.kgw .rechner-ergebnis b { font-size: 1.6rem; }
+}
+body.kgw .zeilen span a.faq-link { color: inherit; border-bottom: 1px dotted currentColor; text-decoration: none; }
