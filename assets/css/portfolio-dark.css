@@ -240,3 +240,4 @@ body.kgw .social-liste img { width: 20px; height: 20px; }
 	body.kgw .zeilen.werdegang span { flex: none; }
 }
 body.kgw .nowrap { white-space: nowrap; }
+body.kgw .preis .eyebrow { white-space: nowrap; letter-spacing: 0.1em; }
