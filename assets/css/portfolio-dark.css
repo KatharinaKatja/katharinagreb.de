@@ -259,3 +259,13 @@ body.kgw .faq summary::-webkit-details-marker { display: none; }
 body.kgw .faq summary:after { content: '+'; font-family: var(--mono); color: var(--blau-hell); }
 body.kgw .faq details[open] summary:after { content: '–'; }
 body.kgw .faq details p { margin: 0.6rem 0 0; color: var(--grau); font-size: 0.95rem; }
+
+/* Preise: Einleitung, Button pro Karte, "Immer dabei" (angelehnt an die Preisseite von Breakline) */
+body.kgw #preise p.intro { color: var(--grau); margin: -0.6rem 0 1.6rem; }
+body.kgw .preis { display: flex; flex-direction: column; }
+body.kgw .preis .button { margin-top: auto; position: relative; top: 1.2rem; margin-bottom: 1.2rem; width: 100%; text-align: center; }
+body.kgw .preis.hervor .button { box-shadow: none; background: #fff; color: var(--dunkel) !important; }
+body.kgw .inklusive { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem 1.5rem; }
+body.kgw .inklusive li { padding: 0 0 0 1.6rem; position: relative; font-size: 0.95rem; }
+body.kgw .inklusive li:before { content: '✓'; position: absolute; left: 0; color: var(--blau-hell); font-weight: 700; }
+@media screen and (max-width: 736px) { body.kgw .inklusive { grid-template-columns: 1fr; } }
