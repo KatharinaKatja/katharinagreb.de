@@ -269,3 +269,11 @@ body.kgw .inklusive { list-style: none; padding: 0; margin: 0; display: grid; gr
 body.kgw .inklusive li { padding: 0 0 0 1.6rem; position: relative; font-size: 0.95rem; }
 body.kgw .inklusive li:before { content: '✓'; position: absolute; left: 0; color: var(--blau-hell); font-weight: 700; }
 @media screen and (max-width: 736px) { body.kgw .inklusive { grid-template-columns: 1fr; } }
+
+/* 3D-Hintergrund (assets/js/hero3d.min.js) */
+body.kgw #bg:after { z-index: 0; }
+body.kgw #bg canvas.hero3d { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; display: block; transition: filter 0.325s ease-in-out, transform 0.325s ease-in-out; }
+body.kgw.has-3d #bg:before { background-image: radial-gradient(ellipse 55% 45% at 50% 50%, rgba(11, 11, 16, 0.55), rgba(11, 11, 16, 0) 75%); }
+body.kgw.is-article-visible #bg canvas.hero3d { filter: blur(6px) brightness(0.6); transform: scale(1.03); }
+body.kgw #header { background-image: none; }
+body.kgw #header .logo img { height: 50px; width: auto; }
