@@ -276,4 +276,3 @@ body.kgw #bg canvas.hero3d { position: absolute; inset: 0; width: 100%; height: 
 body.kgw.has-3d #bg:before { background-image: radial-gradient(ellipse 55% 45% at 50% 50%, rgba(11, 11, 16, 0.55), rgba(11, 11, 16, 0) 75%); }
 body.kgw.is-article-visible #bg canvas.hero3d { filter: blur(6px) brightness(0.6); transform: scale(1.03); }
 body.kgw #header { background-image: none; }
-body.kgw #header .logo img { height: 50px; width: auto; }
