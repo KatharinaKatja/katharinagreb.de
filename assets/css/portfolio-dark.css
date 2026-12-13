@@ -241,3 +241,21 @@ body.kgw .social-liste img { width: 20px; height: 20px; }
 }
 body.kgw .nowrap { white-space: nowrap; }
 body.kgw .preis .eyebrow { white-space: nowrap; letter-spacing: 0.1em; }
+
+/* Hero: Call-to-Action und Kunden (Social Proof) */
+body.kgw #header ul.hero-cta { justify-content: center; margin: 1.6rem 0 0; }
+body.kgw #header .content p.kunden { margin: 1.4rem 0 0; font-size: 0.85rem; color: rgba(244, 243, 239, 0.55); }
+body.kgw #header .content p.kunden span { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--blau-hell); margin-right: 0.5rem; }
+
+/* Menü: Kontakt als hervorgehobener Button */
+body.kgw #header nav ul li a.nav-cta { background-color: var(--blau); color: #fff; }
+body.kgw #header nav ul li a.nav-cta:hover { background-color: #4f49e6; }
+
+/* FAQ unter den Preisen */
+body.kgw .faq { border-top: 1px solid var(--linie); }
+body.kgw .faq details { border-bottom: 1px solid var(--linie); padding: 0.85rem 0; }
+body.kgw .faq summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+body.kgw .faq summary::-webkit-details-marker { display: none; }
+body.kgw .faq summary:after { content: '+'; font-family: var(--mono); color: var(--blau-hell); }
+body.kgw .faq details[open] summary:after { content: '–'; }
+body.kgw .faq details p { margin: 0.6rem 0 0; color: var(--grau); font-size: 0.95rem; }
