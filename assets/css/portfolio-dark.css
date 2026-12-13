@@ -307,3 +307,9 @@ body.kgw .rechner .button { margin-top: 1.2rem; }
 	body.kgw .rechner-ergebnis b { font-size: 1.6rem; }
 }
 body.kgw .zeilen span a.faq-link { color: inherit; border-bottom: 1px dotted currentColor; text-decoration: none; }
+
+/* Footer: Inhalt wie bisher, Schrift an das Menü angeglichen */
+body.kgw #footer { margin-top: 2.5rem; }
+body.kgw #footer .copyright { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.1em; line-height: 2.1; color: var(--grau); opacity: 1; }
+body.kgw #footer .copyright a { color: var(--grau); border-bottom-color: transparent; transition: color 0.2s ease, border-color 0.2s ease; }
+body.kgw #footer .copyright a:hover { color: var(--blau-hell); border-bottom-color: var(--blau-hell); }
